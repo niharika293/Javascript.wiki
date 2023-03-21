@@ -45,7 +45,31 @@ Caching proxy -
 
 Offline web app / PWA -
 
+If you wanna make an offline web app, then u can use PWA ; here the service worker acts like a proxy. It edits responses in your page's network requests. 
+Happens in the browser, if you've got a cache, even when there's no internet connection, you can still make network requests based upon the cached data.
+
 ![image](https://user-images.githubusercontent.com/40358458/226590563-9a67f2ba-0943-4fc6-9fbf-0138efb953aa.png)
+
+Service workers also have an installation life cycle. 
+
+![image](https://user-images.githubusercontent.com/40358458/226605200-61745c57-2345-451a-abdd-c4e1a3ec4afc.png)
+
+![image](https://user-images.githubusercontent.com/40358458/226605710-47279f93-ffe3-4a8a-8a0c-61db3b634514.png)
+
+Example - service worker
+
+![image](https://user-images.githubusercontent.com/40358458/226607965-883574c1-70c0-412c-9d72-956d2c2fac71.png)
+
+Service worker's javascript -
+
+![image](https://user-images.githubusercontent.com/40358458/226608365-503c7678-e402-42c3-9cc2-9802e6a21c45.png)
+
+![image](https://user-images.githubusercontent.com/40358458/226608619-fe0b8d9b-7922-48f9-8cf2-09d80f889edf.png)
+
+
+PWAs - 
+
+
 
 
 
