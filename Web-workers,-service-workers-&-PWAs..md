@@ -19,6 +19,31 @@ Example - Every 2 seconds, calculate fibonacci & send to main thread.
 
 ![image](https://user-images.githubusercontent.com/40358458/226587546-93e7176c-faab-4ee9-b824-0e08643bea8e.png)
 
+Conclusion - web workers 
+
+![image](https://user-images.githubusercontent.com/40358458/226587946-3cf87cba-783d-4dd9-8229-c5106a60caaf.png)
+
+Service workers - 
+
+![image](https://user-images.githubusercontent.com/40358458/226588724-a8a0e195-9586-4ba7-9977-2d6a06c635eb.png)
+
+Proxy - [ A substitute who stands in for or represents other].
+
+It helps prevent an attacker from invading a private network and is one of several tools used to build a firewall.
+
+The word proxy means "to act on behalf of another," and a proxy server acts on behalf of the user. All requests to the Internet go to the proxy server first, which evaluates the request and forwards it to the Internet. Likewise, responses come back to the proxy server and then to the user.
+
+![image](https://user-images.githubusercontent.com/40358458/226588863-7bcfb247-49bd-4fcf-8fed-21105cf4ad93.png)
+
+On the internet, whenever hitting the server, proxy comes into the picture. Client never directly hits the server, it finds some access point thru our wifi & then reaches the server, with a proxy.
+
+![image](https://user-images.githubusercontent.com/40358458/226589320-c74fd999-4f76-4c29-99a7-bed81169e4cf.png)
+
+Caching proxy -
+
+![image](https://user-images.githubusercontent.com/40358458/226589398-eb341a9d-3b63-48e3-a654-90a207534e31.png)
+
+
 
 
 
