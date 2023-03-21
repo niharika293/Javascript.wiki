@@ -43,6 +43,12 @@ Caching proxy -
 
 ![image](https://user-images.githubusercontent.com/40358458/226589398-eb341a9d-3b63-48e3-a654-90a207534e31.png)
 
+Offline web app / PWA -
+
+![image](https://user-images.githubusercontent.com/40358458/226590563-9a67f2ba-0943-4fc6-9fbf-0138efb953aa.png)
+
+
+
 
 
 
